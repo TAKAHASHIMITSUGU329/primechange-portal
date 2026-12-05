@@ -2,8 +2,8 @@
   "metadata": {
     "title": "ホテル清掃実績（日報）",
     "source": "Google Sheets daily report tabs via GAS CSV proxy",
-    "generated_date": "2026-12-04",
-    "target_period": "2026-12-01〜2026-12-04",
+    "generated_date": "2026-12-05",
+    "target_period": "2026-12-01〜2026-12-05",
     "hotels_total": 19,
     "hotels_downloaded": 19,
     "hotels_with_data": 18,
@@ -13,22 +13,22 @@
     "failures": []
   },
   "portfolio_summary": {
-    "days": 72,
+    "days": 90,
     "date_min": "2026-12-01",
-    "date_max": "2026-12-04",
-    "total_cleaned_rooms": 10774,
-    "total_occupied_rooms": 12607,
-    "total_workload": 2401,
-    "total_claims": 0,
-    "avg_cleaned_rooms": 153.9,
-    "avg_occupied_rooms": 180.1,
-    "avg_workload": 200.1,
-    "avg_maids": 10.2,
-    "avg_checkers": 7.4,
+    "date_max": "2026-12-05",
+    "total_cleaned_rooms": 10909,
+    "total_occupied_rooms": 12751,
+    "total_workload": 2693,
+    "total_claims": 1,
+    "avg_cleaned_rooms": 153.6,
+    "avg_occupied_rooms": 179.6,
+    "avg_workload": 207.2,
+    "avg_maids": 10.0,
+    "avg_checkers": 6.8,
     "avg_completion_time": null,
     "time_data_points": 0,
-    "cleaned_room_data_points": 70,
-    "workload_data_points": 12
+    "cleaned_room_data_points": 71,
+    "workload_data_points": 13
   },
   "hotels": {
     "daiwa_osaki": {
@@ -39,9 +39,9 @@
         "③R8_12日報"
       ],
       "summary": {
-        "days": 4,
+        "days": 5,
         "date_min": "2026-12-01",
-        "date_max": "2026-12-04",
+        "date_max": "2026-12-05",
         "total_cleaned_rooms": 456,
         "total_occupied_rooms": 658,
         "total_workload": 0,
@@ -132,6 +132,16 @@
           "workload": null,
           "total_staff": null,
           "rooms_per_maid": null
+        },
+        {
+          "date": "2026-12-05",
+          "claims": 0,
+          "completion_time": null,
+          "maids": null,
+          "checkers": null,
+          "workload": null,
+          "total_staff": null,
+          "rooms_per_maid": null
         }
       ]
     },
@@ -143,9 +153,9 @@
         "③R8_12日報"
       ],
       "summary": {
-        "days": 4,
+        "days": 5,
         "date_min": "2026-12-01",
-        "date_max": "2026-12-04",
+        "date_max": "2026-12-05",
         "total_cleaned_rooms": 776,
         "total_occupied_rooms": 877,
         "total_workload": 0,
@@ -227,6 +237,16 @@
           "workload": null,
           "total_staff": null,
           "rooms_per_maid": null
+        },
+        {
+          "date": "2026-12-05",
+          "claims": 0,
+          "completion_time": null,
+          "maids": null,
+          "checkers": null,
+          "workload": null,
+          "total_staff": null,
+          "rooms_per_maid": null
         }
       ]
     },
@@ -238,9 +258,9 @@
         "③R8_12日報"
       ],
       "summary": {
-        "days": 4,
+        "days": 5,
         "date_min": "2026-12-01",
-        "date_max": "2026-12-04",
+        "date_max": "2026-12-05",
         "total_cleaned_rooms": 1633,
         "total_occupied_rooms": 1731,
         "total_workload": 0,
@@ -331,6 +351,16 @@
           "workload": null,
           "total_staff": 14.0,
           "rooms_per_maid": null
+        },
+        {
+          "date": "2026-12-05",
+          "claims": 0,
+          "completion_time": null,
+          "maids": null,
+          "checkers": null,
+          "workload": null,
+          "total_staff": null,
+          "rooms_per_maid": null
         }
       ]
     },
@@ -342,21 +372,21 @@
         "③R8_12日報"
       ],
       "summary": {
-        "days": 4,
+        "days": 5,
         "date_min": "2026-12-01",
-        "date_max": "2026-12-04",
-        "total_cleaned_rooms": 379,
-        "total_occupied_rooms": 444,
+        "date_max": "2026-12-05",
+        "total_cleaned_rooms": 514,
+        "total_occupied_rooms": 588,
         "total_workload": 575,
         "total_claims": 0,
-        "avg_cleaned_rooms": 126.3,
-        "avg_occupied_rooms": 148.0,
+        "avg_cleaned_rooms": 128.5,
+        "avg_occupied_rooms": 147.0,
         "avg_workload": 143.8,
         "avg_maids": 9.0,
         "avg_checkers": 1.8,
         "avg_completion_time": null,
         "time_data_points": 0,
-        "cleaned_room_data_points": 3,
+        "cleaned_room_data_points": 4,
         "workload_data_points": 4
       },
       "daily_entries": [
@@ -419,6 +449,15 @@
         },
         {
           "date": "2026-12-04",
+          "room_count": 156,
+          "occupied_rooms": 144,
+          "cleaned_rooms": 135,
+          "dd_rooms": 9,
+          "single_rooms": 4,
+          "twin_rooms": 2,
+          "double_rooms": null,
+          "extra_rooms": null,
+          "vcan_checks": null,
           "claims": 0,
           "completion_time": null,
           "maids": 9,
@@ -426,6 +465,16 @@
           "workload": 150,
           "total_staff": 10.0,
           "rooms_per_maid": 16.7
+        },
+        {
+          "date": "2026-12-05",
+          "claims": 0,
+          "completion_time": null,
+          "maids": null,
+          "checkers": null,
+          "workload": null,
+          "total_staff": null,
+          "rooms_per_maid": null
         }
       ]
     },
@@ -437,9 +486,9 @@
         "③R8_12日報"
       ],
       "summary": {
-        "days": 4,
+        "days": 5,
         "date_min": "2026-12-01",
-        "date_max": "2026-12-04",
+        "date_max": "2026-12-05",
         "total_cleaned_rooms": 497,
         "total_occupied_rooms": 569,
         "total_workload": 0,
@@ -530,6 +579,16 @@
           "workload": null,
           "total_staff": 10.0,
           "rooms_per_maid": null
+        },
+        {
+          "date": "2026-12-05",
+          "claims": 0,
+          "completion_time": null,
+          "maids": 6,
+          "checkers": 3,
+          "workload": null,
+          "total_staff": 9.0,
+          "rooms_per_maid": null
         }
       ]
     },
@@ -541,9 +600,9 @@
         "③R8_12日報"
       ],
       "summary": {
-        "days": 4,
+        "days": 5,
         "date_min": "2026-12-01",
-        "date_max": "2026-12-04",
+        "date_max": "2026-12-05",
         "total_cleaned_rooms": 574,
         "total_occupied_rooms": 604,
         "total_workload": 0,
@@ -551,7 +610,7 @@
         "avg_cleaned_rooms": 143.5,
         "avg_occupied_rooms": 151.0,
         "avg_workload": null,
-        "avg_maids": 8.7,
+        "avg_maids": 8.8,
         "avg_checkers": 2.0,
         "avg_completion_time": null,
         "time_data_points": 0,
@@ -629,6 +688,16 @@
           "vcan_checks": 11,
           "claims": 0,
           "completion_time": null,
+          "maids": 9,
+          "checkers": 2,
+          "workload": null,
+          "total_staff": 11.0,
+          "rooms_per_maid": null
+        },
+        {
+          "date": "2026-12-05",
+          "claims": 0,
+          "completion_time": null,
           "maids": null,
           "checkers": null,
           "workload": null,
@@ -645,9 +714,9 @@
         "④R8_12日報"
       ],
       "summary": {
-        "days": 4,
+        "days": 5,
         "date_min": "2026-12-01",
-        "date_max": "2026-12-04",
+        "date_max": "2026-12-05",
         "total_cleaned_rooms": 447,
         "total_occupied_rooms": 384,
         "total_workload": 0,
@@ -655,7 +724,7 @@
         "avg_cleaned_rooms": 111.8,
         "avg_occupied_rooms": 96.0,
         "avg_workload": null,
-        "avg_maids": 0.1,
+        "avg_maids": 0.2,
         "avg_checkers": null,
         "avg_completion_time": null,
         "time_data_points": 0,
@@ -731,6 +800,16 @@
           "double_rooms": null,
           "extra_rooms": null,
           "vcan_checks": null
+        },
+        {
+          "date": "2026-12-05",
+          "claims": 0,
+          "completion_time": null,
+          "maids": 0.23809523809523808,
+          "checkers": null,
+          "workload": null,
+          "total_staff": 0.23809523809523808,
+          "rooms_per_maid": null
         }
       ]
     },
@@ -742,9 +821,9 @@
         "③R8_12日報"
       ],
       "summary": {
-        "days": 4,
+        "days": 5,
         "date_min": "2026-12-01",
-        "date_max": "2026-12-04",
+        "date_max": "2026-12-05",
         "total_cleaned_rooms": 335,
         "total_occupied_rooms": 416,
         "total_workload": 0,
@@ -835,6 +914,16 @@
           "workload": null,
           "total_staff": null,
           "rooms_per_maid": null
+        },
+        {
+          "date": "2026-12-05",
+          "claims": 0,
+          "completion_time": null,
+          "maids": null,
+          "checkers": null,
+          "workload": null,
+          "total_staff": null,
+          "rooms_per_maid": null
         }
       ]
     },
@@ -846,22 +935,22 @@
         "③R8_12日報"
       ],
       "summary": {
-        "days": 4,
+        "days": 5,
         "date_min": "2026-12-01",
-        "date_max": "2026-12-04",
+        "date_max": "2026-12-05",
         "total_cleaned_rooms": 1009,
         "total_occupied_rooms": 1109,
-        "total_workload": 882,
+        "total_workload": 1174,
         "total_claims": 0,
         "avg_cleaned_rooms": 252.2,
         "avg_occupied_rooms": 277.2,
-        "avg_workload": 294.0,
-        "avg_maids": 21.3,
+        "avg_workload": 293.5,
+        "avg_maids": 21.8,
         "avg_checkers": 7.0,
         "avg_completion_time": null,
         "time_data_points": 0,
         "cleaned_room_data_points": 4,
-        "workload_data_points": 3
+        "workload_data_points": 4
       },
       "daily_entries": [
         {
@@ -934,6 +1023,16 @@
           "vcan_checks": 0.0,
           "claims": 0,
           "completion_time": null,
+          "maids": 23,
+          "checkers": 7,
+          "workload": 292,
+          "total_staff": 30.0,
+          "rooms_per_maid": 12.7
+        },
+        {
+          "date": "2026-12-05",
+          "claims": 0,
+          "completion_time": null,
           "maids": null,
           "checkers": null,
           "workload": null,
@@ -950,9 +1049,9 @@
         "③R8_12日報"
       ],
       "summary": {
-        "days": 4,
+        "days": 5,
         "date_min": "2026-12-01",
-        "date_max": "2026-12-04",
+        "date_max": "2026-12-05",
         "total_cleaned_rooms": 460,
         "total_occupied_rooms": 565,
         "total_workload": 0,
@@ -1043,6 +1142,16 @@
           "workload": null,
           "total_staff": null,
           "rooms_per_maid": null
+        },
+        {
+          "date": "2026-12-05",
+          "claims": 0,
+          "completion_time": null,
+          "maids": null,
+          "checkers": null,
+          "workload": null,
+          "total_staff": null,
+          "rooms_per_maid": null
         }
       ]
     },
@@ -1054,9 +1163,9 @@
         "③R8_12日報"
       ],
       "summary": {
-        "days": 4,
+        "days": 5,
         "date_min": "2026-12-01",
-        "date_max": "2026-12-04",
+        "date_max": "2026-12-05",
         "total_cleaned_rooms": 581,
         "total_occupied_rooms": 801,
         "total_workload": 0,
@@ -1147,6 +1256,16 @@
           "workload": null,
           "total_staff": null,
           "rooms_per_maid": null
+        },
+        {
+          "date": "2026-12-05",
+          "claims": 0,
+          "completion_time": null,
+          "maids": null,
+          "checkers": null,
+          "workload": null,
+          "total_staff": null,
+          "rooms_per_maid": null
         }
       ]
     },
@@ -1158,9 +1277,9 @@
         "③R8_12日報"
       ],
       "summary": {
-        "days": 4,
+        "days": 5,
         "date_min": "2026-12-01",
-        "date_max": "2026-12-04",
+        "date_max": "2026-12-05",
         "total_cleaned_rooms": 425,
         "total_occupied_rooms": 525,
         "total_workload": 0,
@@ -1168,7 +1287,7 @@
         "avg_cleaned_rooms": 106.2,
         "avg_occupied_rooms": 131.2,
         "avg_workload": null,
-        "avg_maids": 5.5,
+        "avg_maids": 5.7,
         "avg_checkers": 1.0,
         "avg_completion_time": null,
         "time_data_points": 0,
@@ -1246,6 +1365,16 @@
           "vcan_checks": null,
           "claims": 0,
           "completion_time": null,
+          "maids": 6,
+          "checkers": 1,
+          "workload": null,
+          "total_staff": 7.0,
+          "rooms_per_maid": null
+        },
+        {
+          "date": "2026-12-05",
+          "claims": 0,
+          "completion_time": null,
           "maids": null,
           "checkers": null,
           "workload": null,
@@ -1262,9 +1391,9 @@
         "③R8_12日報"
       ],
       "summary": {
-        "days": 4,
+        "days": 5,
         "date_min": "2026-12-01",
-        "date_max": "2026-12-04",
+        "date_max": "2026-12-05",
         "total_cleaned_rooms": 586,
         "total_occupied_rooms": 878,
         "total_workload": 715,
@@ -1355,6 +1484,16 @@
           "workload": null,
           "total_staff": 14.0,
           "rooms_per_maid": null
+        },
+        {
+          "date": "2026-12-05",
+          "claims": 0,
+          "completion_time": null,
+          "maids": null,
+          "checkers": null,
+          "workload": null,
+          "total_staff": null,
+          "rooms_per_maid": null
         }
       ]
     },
@@ -1366,13 +1505,13 @@
         "③R8_12日報"
       ],
       "summary": {
-        "days": 4,
+        "days": 5,
         "date_min": "2026-12-01",
-        "date_max": "2026-12-04",
+        "date_max": "2026-12-05",
         "total_cleaned_rooms": 305,
         "total_occupied_rooms": 468,
         "total_workload": 229,
-        "total_claims": 0,
+        "total_claims": 1,
         "avg_cleaned_rooms": 76.2,
         "avg_occupied_rooms": 117.0,
         "avg_workload": 114.5,
@@ -1459,6 +1598,16 @@
           "workload": null,
           "total_staff": null,
           "rooms_per_maid": null
+        },
+        {
+          "date": "2026-12-05",
+          "claims": 1,
+          "completion_time": null,
+          "maids": null,
+          "checkers": null,
+          "workload": null,
+          "total_staff": null,
+          "rooms_per_maid": null
         }
       ]
     },
@@ -1494,9 +1643,9 @@
         "③R8_12日報"
       ],
       "summary": {
-        "days": 4,
+        "days": 5,
         "date_min": "2026-12-01",
-        "date_max": "2026-12-04",
+        "date_max": "2026-12-05",
         "total_cleaned_rooms": 369,
         "total_occupied_rooms": 379,
         "total_workload": 0,
@@ -1504,7 +1653,7 @@
         "avg_cleaned_rooms": 92.2,
         "avg_occupied_rooms": 94.8,
         "avg_workload": null,
-        "avg_maids": 9.3,
+        "avg_maids": 9.2,
         "avg_checkers": 2.0,
         "avg_completion_time": null,
         "time_data_points": 0,
@@ -1582,10 +1731,20 @@
           "vcan_checks": 2,
           "claims": 0,
           "completion_time": null,
-          "maids": null,
-          "checkers": null,
+          "maids": 10,
+          "checkers": 2,
           "workload": null,
-          "total_staff": null,
+          "total_staff": 12.0,
+          "rooms_per_maid": null
+        },
+        {
+          "date": "2026-12-05",
+          "claims": 0,
+          "completion_time": null,
+          "maids": 8,
+          "checkers": 2,
+          "workload": null,
+          "total_staff": 10.0,
           "rooms_per_maid": null
         }
       ]
@@ -1598,9 +1757,9 @@
         "④R8_12日報"
       ],
       "summary": {
-        "days": 4,
+        "days": 5,
         "date_min": "2026-12-01",
-        "date_max": "2026-12-04",
+        "date_max": "2026-12-05",
         "total_cleaned_rooms": 575,
         "total_occupied_rooms": 586,
         "total_workload": 0,
@@ -1691,6 +1850,16 @@
           "workload": null,
           "total_staff": 14.0,
           "rooms_per_maid": null
+        },
+        {
+          "date": "2026-12-05",
+          "claims": 0,
+          "completion_time": null,
+          "maids": null,
+          "checkers": null,
+          "workload": null,
+          "total_staff": null,
+          "rooms_per_maid": null
         }
       ]
     },
@@ -1702,9 +1871,9 @@
         "③R8_12日報"
       ],
       "summary": {
-        "days": 4,
+        "days": 5,
         "date_min": "2026-12-01",
-        "date_max": "2026-12-04",
+        "date_max": "2026-12-05",
         "total_cleaned_rooms": 635,
         "total_occupied_rooms": 709,
         "total_workload": 0,
@@ -1795,6 +1964,16 @@
           "workload": null,
           "total_staff": null,
           "rooms_per_maid": null
+        },
+        {
+          "date": "2026-12-05",
+          "claims": 0,
+          "completion_time": null,
+          "maids": null,
+          "checkers": null,
+          "workload": null,
+          "total_staff": null,
+          "rooms_per_maid": null
         }
       ]
     },
@@ -1806,9 +1985,9 @@
         "③R8_12日報"
       ],
       "summary": {
-        "days": 4,
+        "days": 5,
         "date_min": "2026-12-01",
-        "date_max": "2026-12-04",
+        "date_max": "2026-12-05",
         "total_cleaned_rooms": 732,
         "total_occupied_rooms": 904,
         "total_workload": 0,
@@ -1898,6 +2077,16 @@
           "checkers": 5,
           "workload": null,
           "total_staff": 18.0,
+          "rooms_per_maid": null
+        },
+        {
+          "date": "2026-12-05",
+          "claims": 0,
+          "completion_time": null,
+          "maids": null,
+          "checkers": null,
+          "workload": null,
+          "total_staff": null,
           "rooms_per_maid": null
         }
       ]
